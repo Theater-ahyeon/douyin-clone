@@ -15,6 +15,36 @@
 
 ---
 
+<!-- theater-ahyeon-readme-refresh: 2026-12-19 -->
+
+## At a glance
+
+FastVideo: 独立实现（clean-room）的抖音风格短视频平台，Web + Windows(Electron) + Android(WebView) 三端，Node 24 零依赖后端
+
+| | |
+| --- | --- |
+| Primary technology | JavaScript / TypeScript |
+| Default branch | `main` |
+| Local start | `npm install && npm run dev` |
+
+### Repository map
+
+```text
+android/
+desktop/
+docs/
+LICENSE
+package-lock.json
+package.json
+README.md
+scripts/
+```
+
+### Documentation
+
+Continue with [docs/](docs/), [LICENSE](LICENSE).
+
+---
 ## 1. 快速开始
 
 要求 **Node ≥ 22.5**（开发验证于 v24.13.0）。
